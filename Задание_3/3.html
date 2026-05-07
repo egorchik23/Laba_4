@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;            
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 40px;
+            color: #fff;
+        }
+
+        .card {
+            max-width: 850px;
+            margin: 0 auto;
+            background-color: #0d4f47;
+            padding: 50px 60px;
+            border-radius: 4px;
+        }
+
+        .header {
+            font-size: 14px;
+            color: #b9e0db;
+            margin-bottom: 25px;
+        }
+
+        .title {
+            font-size: 36px;
+            font-weight: bold;
+            line-height: 1.2;
+            margin-bottom: 45px;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .avatar {
+            width: 75px;
+            height: 75px;
+            background-color: #fff;
+            border-radius: 50%;
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+
+        .avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .items {
+            display: flex;
+            flex-direction: row;
+            gap: 45px;
+        }
+
+        .item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        ._1str {
+            font-size: 12px;
+            color: #b9e0db;
+            margin-bottom: 4px;
+        }
+
+        ._2str {
+            font-size: 14px;
+            font-weight: normal;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 0;
+            }
+
+            .card {
+                padding: 30px 20px;
+                border-radius: 0;
+            }
+
+            .title {
+                font-size: 26px;
+                margin-bottom: 35px;
+            }
+
+            .info {
+                gap: 15px; 
+            }
+
+            .avatar {
+                width: 65px;
+                height: 65px;
+            }
+
+            .items {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px 0;
+                width: 100%;
+            }
+
+            .item {
+                flex-basis: 50%;
+                padding-right: 10px;
+            }
+
+            ._1str {
+                font-size: 11px;
+            }
+
+            ._2str {
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        
+        <div class="header">Home / Articles /</div>
+
+        <h1 class="title">
+            The Difference Between <br>
+            Responsive and Adaptive Design
+        </h1>
+
+        <div class="info">
+            <div class="avatar">
+                <img src="images/Рисунок2.png" alt="Avatar">
+            </div>
+
+            <div class="items">
+                <div class="item">
+                    <div class="_1str">Updated</div>
+                    <div class="_2str">Nov 17, 2018</div>
+                </div>
+
+                <div class="item">
+                    <div class="_1str">Author</div>
+                    <div class="_2str">Geoff Graham</div>
+                </div>
+
+                <div class="item">
+                    <div class="_1str">49 Comments</div>
+                    <div class="_2str">Go to comments</div>
+                </div>
+
+                <div class="item">
+                    <div class="_1str">Published</div>
+                    <div class="_2str">Nov 11, 2018</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

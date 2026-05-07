@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;            
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+            color: #333;
+        }
+
+        article {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .text {
+            flex: 1;
+            background-color: #fff;
+            padding: 20px;
+        }
+
+        .text h1 {
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 12px;
+            color: #111;
+        }
+
+        .text h2 {
+            font-size: 26px;
+            font-weight: bold;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: #111;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.4;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 16px;
+        }
+
+        .bar {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            width: 220px;
+            flex-shrink: 0;
+        }
+
+        .menu {
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .title {
+            background-color: rgb(100, 82, 157);
+            color: #fff;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 10px 14px;
+        }
+
+        .item {
+            background-color: #5f8bc550;
+            font-size: 13px;
+            color: #333;
+            padding: 10px 14px;
+            border-bottom: 1px solid rgba(100, 82, 157, 0.64);
+        }
+
+        .item:last-child {
+            border-bottom: none;
+            border-radius: 0 0 6px 6px;
+        }
+
+        @media (max-width: 800px) {
+            article {
+                flex-direction: column;
+            }
+
+            .bar {
+                width: 100%;
+                flex-direction: row;
+                gap: 16px;
+            }
+
+            .menu {
+                flex: 1;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .bar {
+                flex-direction: column;
+            }
+
+            p {
+                text-align: justify;
+            }
+        }
+    </style>
+</head>
+<body>
+    <article>
+        <div class="text">
+            <h1>Introduction</h1>
+            <p>Aenean dictum elit sapien, et tempor leo malesuada eget. Praesent sed metus laoreet lacus suscipit auctor in id turpis. Nullam a sapien quis urna tincidunt hendrerit. Nulla consectetur varius diam, et tincidunt velit ullamcorper ac. Sed rhoncus tempus tortor, at ornare nisi gravida at. Duis purus urna, tempor non posuere sed, ultrices ut tortor. Nullam pellentesque mi ut vehicula sagittis. In vel luctus tortor. Vivamus luctus, tellus ac bibendum scelerisque, leo leo lacinia ipsum, vitae aliquet velit enim lobortis erat. Quisque dictum a dolor vel condimentum. Phasellus vel lectus erat. Sed congue nec ex eget varius. Suspendisse ultrices tortor eu porttitor hendrerit.</p>
+            <h2>Additional Information</h2>
+            <p>Duis sed pharetra odio. Donec luctus posuere nibh, eget posuere nisl varius vel. Maecenas urna ante, facilisis id libero ut, vestibulum tristique lacus. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Pellentesque elit massa, dapibus et metus nec, lacinia lacinia diam. Aliquam id efficitur purus. Sed facilisis dolor ac enim ornare pretium. Nulla fermentum nisi eget ligula condimentum, ut dictum felis faucibus. Suspendisse urna purus, pretium sit amet vehicula nec, ullamcorper non tortor.</p>
+            <p>Aenean non placerat eros. Aliquam consequat quis lorem non vulputate. Mauris urna magna, porttitor eget posuere nec, dictum at mi. Aenean ornare libero in est laoreet, sit amet sodales enim bibendum. Etiam est ante, hendrerit sed efficitur vel, porttitor sed lacus. Nunc ipsum lectus, iaculis eget mauris nec, viverra pretium justo. Duis a turpis volutpat elit vulputate porttitor porta eu augue.</p>
+        </div>
+        <div class="bar">
+
+            <div class="menu">
+                <div class="title">Actions</div>
+                <div class="item">Lorem ipsum dolor sit amet.</div>
+                <div class="item">Lorem, ipsum dolor sit amet consectetur adipisicing.</div>
+                <div class="item">Lorem, ipsum dolor.</div>
+            </div>
+
+            <div class="menu">
+                <div class="title">Plans</div>
+                <div class="item">Lorem ipsum dolor sit amet.</div>
+                <div class="item">Lorem, ipsum dolor sit amet consectetur adipisicing.</div>
+            </div>
+
+        </div>
+    </article>
+</body>
+</html>
